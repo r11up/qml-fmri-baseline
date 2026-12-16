@@ -92,6 +92,7 @@ Regenerate this table, then the full sweep with every significant win listed:
 ```bash
 python scripts/make_metrics.py --all
 python scripts/advantage_sweep.py --list
+python scripts/dependence_aware_stats.py --json results/revision/dependence_aware_stats.json
 ```
 
 ### What survives the degeneracy filter
@@ -375,6 +376,7 @@ scripts/
   run_kernel_generalization.py does effective dimension track generalization for both kernels?
   # analysis and reporting
   advantage_sweep.py      every matched comparison, screened for degenerate comparators
+  dependence_aware_stats.py fold-dependence-corrected tests, random-effects pooling and equivalence tests
   analyse_plans.py        pools a plan across cohorts, flags which arm loses each test
   make_metrics.py         confusion matrices, sensitivity, precision, MCC from stored folds
   make_figures.py         every figure in the manuscript
